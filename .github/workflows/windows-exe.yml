@@ -1,6 +1,7 @@
 name: Windows exe
 
 on:
+  workflow_dispatch: 
   push:
     paths:
       - '**.cpp'
